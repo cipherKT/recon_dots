@@ -40,6 +40,6 @@ hx() {
     echo "[+] Live hosts: $(wc -l < "$output")"
 
     echo "[*] Filtering URLs only"
-    awk '{print $1}' "$output" | anew "$base/httpx_simple.txt"
+    jq -r '.url // empty' "$output" | anew "$base/httpx_simple.txt"
     echo "[+] URLs only: $base/httpx_simple.txt"
 }

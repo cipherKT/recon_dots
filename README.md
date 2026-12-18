@@ -141,7 +141,7 @@ Output:
 
 ```text
 ./live/httpx.txt           ← full httpx output
-./live/httpx_simple.txt    ← URLs only (col 1)
+./live/httpx_simple.txt    ← URLs only (from JSONL .url)
 ```
 
 Dependencies: `httpx`, `anew`
